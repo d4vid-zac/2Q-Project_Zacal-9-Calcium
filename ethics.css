@@ -1,0 +1,136 @@
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 60px;
+  color: darkgray;
+  background: white;
+}
+
+header {
+  background: #00008B;
+  border-bottom: 3px solid #660066;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  padding-right: 40px;
+  padding-left: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.logo {
+  color: #ff6600;
+  font-size: 24px;
+  font-weight: bold;
+  transform: rotate(20deg);
+  position: relative;
+  animation: mymove 1s infinite;
+}
+
+@keyframes mymove {
+  from { left: 0px; }
+  to { left: 5px; }
+}
+
+nav a {
+  color: #98c1d9;
+  text-decoration: none;
+  margin-right: 15px;
+  margin-left: 15px;
+}
+
+nav a:hover {
+  color: darkmagenta;
+}
+
+nav a:active {
+  color: orange;
+}
+
+nav a:visited {
+  color: orangered;
+}
+
+:is(ul, ol) {
+  color: red;
+}
+
+main {
+  max-width: 920px;
+  margin-bottom: 40px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+h2 {
+  color: #00466B;
+  border-bottom: 3px solid blue;
+  margin-top: 50px;
+  margin-bottom: 15px;
+  padding-bottom: 5px;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: black;
+}
+
+footer {
+  background: #0B2447;
+  border-top: 3px solid #660066;
+  font-size: 14px;
+  color: white;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 40px;
+  padding-left: 40px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: red;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.fb {
+  background: url('logos.jpg') no-repeat -112px -90px;
+  background-size: 160px 180px;
+  width: 40px;
+  height: 45px;
+  margin: auto;
+}
+
+.ig {
+  background: url('logos.jpg') no-repeat -78px -48px;
+  background-size: 160px 180px;
+  width: 40px;
+  height: 45px;
+  margin: auto;
+}
